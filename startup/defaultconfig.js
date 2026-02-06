@@ -7,14 +7,14 @@ module.exports = {
 	ImageSearch: true,
 	botConfig: {
 		prefix: "~~",
-		ActivityName: "Hello, i'm Ziji",
+		ActivityName: "Hello, i'm Ziven",
 		ActivityType: "Custom",
 		Status: "online",
 		ErrorLog: "1015118615177076767",
 		FeedBack: "1345864371896713288",
-		SupportServer: "https://discord.gg/bkBejRNcR3",
-		InviteBot: "https://discord.com/oauth2/authorize?client_id=1005716197259612193",
-		Banner: "https://cdn.discordapp.com/attachments/1064851388221358153/1298974004291567616/banner.gif",
+		SupportServer: "https://discord.gg/kWWy6rMmh5",
+		InviteBot: "https://discord.com/oauth2/authorize?client_id=1468927389038936207&permissions=8&integration_type=0&scope=bot",
+		Banner: "https://files.catbox.moe/q9axxw.png",
 		rankBackground: "https://i.imgur.com/sVzFJ8W.jpeg",
 	},
 	PlayerConfig: {
@@ -36,7 +36,7 @@ module.exports = {
 		logChannelId: "1468618088558760086",
 	},
 	DeafultLang: "vi",
-	OwnerID: ["661968947327008768"],
+	OwnerID: ["1468048882008199282"],
 	DevGuild: [],
 	disabledCommands: [],
 	DevConfig: {
